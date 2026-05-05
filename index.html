@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geonwoo — I Make Systems That Work Damn Well</title>
+    <meta name="description" content="AI Marketing Operations + Product Builder. 'Why is this like this?'라는 질문 하나로 5년간 마케팅 시스템을 자동화해온 실행가.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Caveat+Brush&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-frame">
+        <!-- Header -->
+        <header class="site-header">
+            <a href="#" class="logo">Geonwoo</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="#work">WORK</a>
+                <a href="#about">ABOUT</a>
+                <a href="#experience">EXPERIENCE</a>
+                <a href="#skills">SKILLS</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Hero -->
+        <main class="hero">
+            <div class="hero-text">
+                <div class="line line-1">I MAKE</div>
+                <div class="line line-2 red">SYSTEMS</div>
+                <div class="line line-3">THAT WORK</div>
+                <div class="line line-4">DAMN</div>
+
+                <div class="good-row">
+                    <span class="good-letter">W</span>
+                    <span class="good-letter">E</span>
+                    <div class="teeth-character" aria-hidden="true">
+                        <svg viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Antenna -->
+                            <line x1="100" y1="6" x2="100" y2="22" stroke="#1d2333" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="100" cy="8" r="5" fill="#d83a3a" stroke="#1d2333" stroke-width="2.5"/>
+
+                            <!-- Envelope body -->
+                            <rect x="42" y="24" width="116" height="86" rx="6" fill="#fff" stroke="#1d2333" stroke-width="3"/>
+                            <!-- Envelope V flap -->
+                            <polyline points="42,30 100,72 158,30" fill="none" stroke="#1d2333" stroke-width="2.5"/>
+
+                            <!-- Eyes -->
+                            <circle cx="74" cy="46" r="4" fill="#1d2333"/>
+                            <circle cx="126" cy="46" r="4" fill="#1d2333"/>
+
+                            <!-- @ stamp on top right corner -->
+                            <circle cx="142" cy="44" r="13" fill="#f5c84a" stroke="#1d2333" stroke-width="2.5"/>
+                            <text x="142" y="50" text-anchor="middle" font-family="Inter, system-ui" font-size="16" font-weight="700" fill="#1d2333">@</text>
+
+                            <!-- Smile -->
+                            <path d="M82 90 Q100 100 118 90" fill="none" stroke="#1d2333" stroke-width="2.5" stroke-linecap="round"/>
+
+                            <!-- Wind-up key (automation) -->
+                            <line x1="42" y1="92" x2="22" y2="92" stroke="#1d2333" stroke-width="3"/>
+                            <circle cx="16" cy="92" r="8" fill="none" stroke="#1d2333" stroke-width="3"/>
+                            <circle cx="22" cy="92" r="3" fill="#1d2333"/>
+
+                            <!-- Left arm waving -->
+                            <path d="M50 60 Q30 50 32 26 Q35 14 48 14" fill="none" stroke="#1d2333" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="36" cy="28" r="5.5" fill="#fff" stroke="#1d2333" stroke-width="2.5"/>
+                            <line x1="36" y1="19" x2="36" y2="23" stroke="#1d2333" stroke-width="2"/>
+                            <line x1="42" y1="24" x2="46" y2="22" stroke="#1d2333" stroke-width="2"/>
+                            <line x1="30" y1="24" x2="26" y2="22" stroke="#1d2333" stroke-width="2"/>
+                            <path d="M28 12 Q24 4 30 0 Q36 -3 42 2 L44 7 L50 5 L48 13 L54 13 L50 19 Q44 24 38 22 Z" fill="#fff" stroke="#1d2333" stroke-width="2.5" stroke-linejoin="round"/>
+
+                            <!-- Right arm down -->
+                            <path d="M158 90 Q175 110 170 138" fill="none" stroke="#1d2333" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="170" cy="143" r="5.5" fill="#fff" stroke="#1d2333" stroke-width="2.5"/>
+                            <line x1="170" y1="134" x2="170" y2="138" stroke="#1d2333" stroke-width="2"/>
+                            <line x1="176" y1="139" x2="180" y2="137" stroke="#1d2333" stroke-width="2"/>
+                            <line x1="164" y1="139" x2="160" y2="137" stroke="#1d2333" stroke-width="2"/>
+                            <ellipse cx="170" cy="156" rx="9" ry="10" fill="#fff" stroke="#1d2333" stroke-width="2.5"/>
+
+                            <!-- Legs -->
+                            <line x1="80" y1="115" x2="78" y2="165" stroke="#1d2333" stroke-width="3" stroke-linecap="round"/>
+                            <line x1="120" y1="115" x2="122" y2="165" stroke="#1d2333" stroke-width="3" stroke-linecap="round"/>
+
+                            <!-- Boots -->
+                            <path d="M62 165 L94 165 L94 188 Q94 193 89 193 L67 193 Q62 193 62 188 Z" fill="#fff" stroke="#1d2333" stroke-width="3" stroke-linejoin="round"/>
+                            <path d="M106 165 L138 165 L138 188 Q138 193 133 193 L111 193 Q106 193 106 188 Z" fill="#fff" stroke="#1d2333" stroke-width="3" stroke-linejoin="round"/>
+                            <line x1="70" y1="170" x2="86" y2="170" stroke="#1d2333" stroke-width="1.5"/>
+                            <line x1="70" y1="176" x2="86" y2="176" stroke="#1d2333" stroke-width="1.5"/>
+                            <line x1="70" y1="182" x2="86" y2="182" stroke="#1d2333" stroke-width="1.5"/>
+                            <line x1="114" y1="170" x2="130" y2="170" stroke="#1d2333" stroke-width="1.5"/>
+                            <line x1="114" y1="176" x2="130" y2="176" stroke="#1d2333" stroke-width="1.5"/>
+                            <line x1="114" y1="182" x2="130" y2="182" stroke="#1d2333" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <span class="good-letter">L</span>
+                    <span class="good-letter">L</span>
+                </div>
+
+                <p class="hero-tag">
+                    <span class="tag-quote">“이건 왜 이러지?”</span> &mdash; 항공정비사 시절의 질문 하나로
+                    <strong>5년간 마케팅 시스템</strong>을 자동화해온 실행가.<br>
+                    이제는 Claude Code 같은 AI CLI로 비개발자의 한계를 넘어 <strong>직접 시스템을 구현</strong>합니다.
+                </p>
+            </div>
+
+            <!-- Side project cards -->
+            <aside class="project-rail">
+                <a href="#proj-marketo" class="project-card">
+                    <div class="project-thumb thumb-marketo" aria-hidden="true">
+                        <div class="thumb-mark">@</div>
+                    </div>
+                    <div class="project-meta">
+                        <div class="brand">MARKETO</div>
+                        <h3 class="title">SEND AUTO</h3>
+                    </div>
+                </a>
+
+                <a href="#proj-push" class="project-card">
+                    <div class="project-thumb thumb-push" aria-hidden="true">
+                        <div class="thumb-mark">▲</div>
+                    </div>
+                    <div class="project-meta">
+                        <div class="brand">PUSH OPS</div>
+                        <h3 class="title">CHANNEL HUB</h3>
+                    </div>
+                </a>
+
+                <a href="#proj-casino" class="project-card">
+                    <div class="project-thumb thumb-casino" aria-hidden="true">
+                        <div class="thumb-mark">★</div>
+                    </div>
+                    <div class="project-meta">
+                        <div class="brand">PHASER 3</div>
+                        <h3 class="title">2.5D LOBBY</h3>
+                    </div>
+                </a>
+            </aside>
+        </main>
+
+        <!-- Marquee strip -->
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>★ AI MARKETING OPS ★ MARKETO 5Y ★ CRM AUTOMATION ★ CLAUDE CODE ★ 1.58억 EMAILS ★ CTOR 65% ★ EST. 2020 ★&nbsp;</span>
+                <span>★ AI MARKETING OPS ★ MARKETO 5Y ★ CRM AUTOMATION ★ CLAUDE CODE ★ 1.58억 EMAILS ★ CTOR 65% ★ EST. 2020 ★&nbsp;</span>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <section class="stats" id="stats">
+            <div class="stat">
+                <div class="stat-num" data-count="158">0</div>
+                <div class="stat-suffix">M+</div>
+                <div class="stat-label">총 이메일 발송<br><small>2023~2026 누적</small></div>
+            </div>
+            <div class="stat">
+                <div class="stat-num" data-count="65">0</div>
+                <div class="stat-suffix">%</div>
+                <div class="stat-label">평균 CTOR<br><small>업계 평균(10~30%)의 2배</small></div>
+            </div>
+            <div class="stat">
+                <div class="stat-num" data-count="80">0</div>
+                <div class="stat-suffix">min/wk</div>
+                <div class="stat-label">자동화로 절약된 시간<br><small>8개월 누적 ≈ 46시간</small></div>
+            </div>
+            <div class="stat">
+                <div class="stat-num" data-count="0" data-target="0.03">0</div>
+                <div class="stat-suffix">%</div>
+                <div class="stat-label">수신거부율<br><small>업계 기준의 1/10</small></div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section about" id="about">
+            <header class="section-head">
+                <span class="eyebrow">ABOUT</span>
+                <h2 class="section-title">제2의 영어, AI를 도구로 쓰는 마케터.</h2>
+            </header>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3 class="card-title">한 줄 소개</h3>
+                    <p>
+                        “이건 왜 이러지?”라는 질문으로 어느 업종에서든 기존 방식을
+                        개선해온 실행가. 지금은 <strong>Claude Code 같은 AI CLI를 도구</strong>로 삼아
+                        비개발자의 한계를 넘어 직접 시스템을 구현해갑니다.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h3 class="card-title">AI 시대의 작동 원칙</h3>
+                    <p>
+                        코드를 손으로 처음부터 작성하는 개발자가 아닙니다.
+                        <strong>AI CLI에 지시</strong>하고, 결과를 <strong>도메인 지식으로 검증</strong>·수정하며 구현합니다.
+                        이는 약점이 아니라 AI 시대의 작동 원칙입니다.
+                    </p>
+                </div>
+
+                <div class="about-card wide">
+                    <h3 class="card-title">반복되는 패턴</h3>
+                    <ul class="pattern-list">
+                        <li><strong>불편한 것을 발견하면</strong> 자동화하거나 직접 만든다.</li>
+                        <li><strong>막혔을 때</strong> 방어하지 않고 “더 배워야겠다”로 전환한다.</li>
+                        <li><strong>외부 구조보다 솔로</strong> risk-first로 vertical slice를 잡는다.</li>
+                        <li><strong>AI 출력을 adversarial reviewer</strong>로 활용해 사각지대를 찾는다.</li>
+                        <li><strong>권한 경계 안</strong>에서 최대치를 설계한다 — 우리 팀 권한의 로직을 먼저 완성하고 의존 구간을 분리한다.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="section experience" id="experience">
+            <header class="section-head">
+                <span class="eyebrow">EXPERIENCE</span>
+                <h2 class="section-title">항공기 정비대에서 마케팅 자동화 대시보드까지.</h2>
+            </header>
+
+            <ol class="timeline">
+                <li class="timeline-item current">
+                    <div class="timeline-year">2023&mdash;Now</div>
+                    <div class="timeline-body">
+                        <h4>DoubleU Casino &middot; User Engagement</h4>
+                        <p class="role">이메일 / Push 채널 단독 담당 &middot; CRM 자동화 기획 &amp; 구현</p>
+                        <ul>
+                            <li>총 <strong>1.58억 건 발송</strong>, CTOR 65~67%, 수신거부율 0.03% 유지</li>
+                            <li>Retention 자동화: 8그룹 × 주 2회 발송 완전 자동화 → <strong>주 80분+ 절약</strong></li>
+                            <li>Push 고도화 통합 웹 시스템 단독 설계 &amp; 구현 (Phase A~D + Customer Journey)</li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="timeline-item">
+                    <div class="timeline-year">2021&mdash;2022</div>
+                    <div class="timeline-body">
+                        <h4>반도체 3차공정 · 해외영업</h4>
+                        <p class="role">글로벌 B2B 영업 &middot; 다국적 고객 커뮤니케이션</p>
+                        <ul>
+                            <li>“왜 이렇게 처리하고 있지?”라는 질문이 <strong>프로세스 개선</strong>으로 이어진 시기</li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="timeline-item">
+                    <div class="timeline-year">2020&mdash;2021</div>
+                    <div class="timeline-body">
+                        <h4>조선 기자재 · SCM 담당</h4>
+                        <p class="role">해외 공급망 관리</p>
+                        <ul>
+                            <li>코로나 귀국 후 첫 한국 커리어 — <strong>적응력과 영어</strong>가 무기였음을 체감</li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="timeline-item">
+                    <div class="timeline-year">~2020</div>
+                    <div class="timeline-body">
+                        <h4>캐나다 · 항공정비사 (AME)</h4>
+                        <p class="role">기술직 실무 &middot; 영어 생활권</p>
+                        <ul>
+                            <li>“이건 문제없나? / 왜 이러지? / 원래 이런 건가?” &mdash; <strong>모든 기획의 근원</strong>이 된 세 가지 질문 습관 형성</li>
+                        </ul>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Skills -->
+        <section class="section skills" id="skills">
+            <header class="section-head">
+                <span class="eyebrow">SKILLS</span>
+                <h2 class="section-title">도구는 더 이상 손에 있지 않다. <em>지시하는 능력</em>에 있다.</h2>
+            </header>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <header>
+                        <h3>Marketo</h3>
+                        <span class="level">전문가 · 5Y</span>
+                    </header>
+                    <p>Smart Campaign 설계, 프로그램 구조 최적화, API 활용. DB 연동 불가 환경에서 MySQL+PHP+스케줄러로 Static List 자동화 파이프라인 직접 구축.</p>
+                </article>
+
+                <article class="skill-card">
+                    <header>
+                        <h3>Claude Code · AI CLI</h3>
+                        <span class="level">중·고급</span>
+                    </header>
+                    <p>요구사항 정의 → 프롬프트 지시 → 결과 검증의 풀-사이클. Subagent-Driven Development로 게임 엔진 등 낯선 도메인도 MVP까지 완성.</p>
+                </article>
+
+                <article class="skill-card">
+                    <header>
+                        <h3>CRM 운영 자동화</h3>
+                        <span class="level">실무 5Y</span>
+                    </header>
+                    <p>Email + Push + Messenger 3채널 풀커버리지 조건부 보상 자동화. 권한 경계 안에서 닫힌 루프를 먼저 완성.</p>
+                </article>
+
+                <article class="skill-card">
+                    <header>
+                        <h3>BigQuery · SQL</h3>
+                        <span class="level">검증 가능</span>
+                    </header>
+                    <p>AI 작성 쿼리의 목적·결과를 도메인 관점에서 검증. Marketo 3년 4개월 성과 분석 대시보드 구축.</p>
+                </article>
+
+                <article class="skill-card">
+                    <header>
+                        <h3>TS · React · Phaser 3</h3>
+                        <span class="level">AI 협업</span>
+                    </header>
+                    <p>손코딩 개발자가 아닌 “지시·검증” 모드. 디자인 토큰 9영역 마이그레이션, 2.5D 메타버스 로비 MVP 구현 경험.</p>
+                </article>
+
+                <article class="skill-card">
+                    <header>
+                        <h3>북미 유저 · 영어</h3>
+                        <span class="level">생활권 경험</span>
+                    </header>
+                    <p>캐나다 항공정비사 시절부터 다져진 영어. 한국 AI 마케팅 직군에서 희소한 글로벌 시각.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section projects" id="work">
+            <header class="section-head">
+                <span class="eyebrow">SELECTED WORK</span>
+                <h2 class="section-title">팀이 실제로 쓰고 있는, 살아있는 시스템들.</h2>
+            </header>
+
+            <div class="case" id="proj-marketo">
+                <div class="case-meta">
+                    <div class="case-num">01</div>
+                    <div class="case-tag">CRM AUTOMATION</div>
+                </div>
+                <div class="case-body">
+                    <h3 class="case-title">Marketo 통합 발송 자동화 대시보드</h3>
+                    <p class="case-summary">
+                        URL 입력 하나로 Marketo 전체 발송 프로세스를 자동화. 토큰 구조 설계,
+                        Asset 라이브러리 사전 구축, RTZ 스케줄링, 발송결과 자동추적까지 한 화면에.
+                    </p>
+                    <ul class="case-bullets">
+                        <li>Phase 1 + RTZ + Activity 자동추적 (5분 Cron · DB 7개 컬럼) 완료</li>
+                        <li>Marketo 610 오류 수정, UTF-8 인코딩 전략, PHPUnit 9개 통과</li>
+                        <li>다음: Kickbox API 연동, 타팀 DB 연동 협의</li>
+                    </ul>
+                    <div class="case-stack">
+                        <span>Marketo API</span><span>PHP</span><span>MySQL</span><span>Claude Code</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case" id="proj-push">
+                <div class="case-meta">
+                    <div class="case-num">02</div>
+                    <div class="case-tag">CHANNEL OPS</div>
+                </div>
+                <div class="case-body">
+                    <h3 class="case-title">Push 고도화 통합 웹 시스템 (Channel Ops Hub)</h3>
+                    <p class="case-summary">
+                        필터·쿼리부터 4주 캘린더, Bulk 1~12회 운영, Customer Journey 빌더까지 — Push 운영자의 손이 가야했던 모든 일을 한 화면 안에서 처리.
+                    </p>
+                    <ul class="case-bullets">
+                        <li>Phase A (필터·쿼리), B (Audience Preview·FreqCap), C (Live Progress·Pause/Resume·Calendar·Bulk), D (디자인 토큰 마이그레이션 9영역) 완료</li>
+                        <li>Customer Journey MVP: 4-pill / health_status 자동 진단 운영자 친화 재설계</li>
+                        <li>인라인 hex 30+ → 1로 정리, 디자인 시스템 단일 소스화</li>
+                    </ul>
+                    <div class="case-stack">
+                        <span>TypeScript</span><span>React</span><span>Design Tokens</span><span>Claude Code</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case" id="proj-casino">
+                <div class="case-meta">
+                    <div class="case-num">03</div>
+                    <div class="case-tag">GAME ENGINE</div>
+                </div>
+                <div class="case-body">
+                    <h3 class="case-title">Casino 2.5D Lobby (Phaser 3)</h3>
+                    <p class="case-summary">
+                        게임 엔진을 모르는 도메인에서도 Subagent-Driven Development로 MVP를 완성. 8방향 아바타·NPC AI·BlendModes 슬롯·카메라 lerp까지 구현.
+                    </p>
+                    <ul class="case-bullets">
+                        <li>월드 3200×1800, 8방향 아바타 (클릭 이동 + 키보드), NPC patrol AI</li>
+                        <li>walk-then-open 인터랙션, 카메라 lerp 팔로우</li>
+                        <li>아바타 스프라이트 파이프라인 재설계: 4-step 합성으로 프레임 흔들림·크기 변동 <strong>0%</strong> 달성</li>
+                    </ul>
+                    <div class="case-stack">
+                        <span>Phaser 3</span><span>Node.js</span><span>Spritesheet Pipeline</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case" id="proj-retention">
+                <div class="case-meta">
+                    <div class="case-num">04</div>
+                    <div class="case-tag">RETENTION</div>
+                </div>
+                <div class="case-body">
+                    <h3 class="case-title">Retention 자동화 파이프라인</h3>
+                    <p class="case-summary">
+                        DB-Marketo 공식 연동이 막힌 환경에서 우회로를 설계해 8그룹 × 주 2회 발송을 완전 자동화. 담당자가 매주 16회 손으로 설정하던 것을 0회로 만들었습니다.
+                    </p>
+                    <ul class="case-bullets">
+                        <li>2025-09 ~ 2026-04: 누적 발송 <strong>128,482 건</strong>, 배달률 99.51%, 평균 오픈율 14.67%</li>
+                        <li>주 수동 작업 <strong>80분+ 절약</strong>, 8개월 누적 약 46시간</li>
+                        <li>통합 Unsubscribed 리스트 + Re-optin 법적 타임스탬프 기록 시스템 동시 설계</li>
+                    </ul>
+                    <div class="case-stack">
+                        <span>Marketo</span><span>MySQL</span><span>PHP Scheduler</span><span>Compliance</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <header class="section-head">
+                <span class="eyebrow">CONTACT</span>
+                <h2 class="section-title">한 줄로 충분합니다. 어떤 시스템을 같이 만들어볼까요?</h2>
+            </header>
+
+            <div class="contact-grid">
+                <a href="mailto:geonryu@afewgoodsoft.com" class="contact-card primary">
+                    <span class="contact-label">EMAIL</span>
+                    <span class="contact-value">geonryu@afewgoodsoft.com</span>
+                    <span class="contact-arrow">↗</span>
+                </a>
+
+                <a href="https://www.linkedin.com/" class="contact-card" target="_blank" rel="noopener">
+                    <span class="contact-label">LINKEDIN</span>
+                    <span class="contact-value">/in/geonwoo</span>
+                    <span class="contact-arrow">↗</span>
+                </a>
+
+                <div class="contact-card mute">
+                    <span class="contact-label">BASED IN</span>
+                    <span class="contact-value">Seoul, Korea · 🌏 EN/KO</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-col">
+                <div class="logo logo-foot">Geonwoo</div>
+                <p>I make systems that work damn well.<br>AI Marketing Operations + Product Builder.</p>
+            </div>
+            <div class="footer-col">
+                <h4>STUDIO</h4>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#work">Work</a>
+            </div>
+            <div class="footer-col">
+                <h4>CONNECT</h4>
+                <a href="mailto:geonryu@afewgoodsoft.com">geonryu@afewgoodsoft.com</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="#contact">Hire me</a>
+            </div>
+            <div class="footer-bottom">© 2026 Geonwoo · Built with Claude Code · 이 사이트 자체가 포트폴리오의 일부입니다.</div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
